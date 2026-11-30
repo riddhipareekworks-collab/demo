@@ -1,5 +1,9 @@
 {
   "name": "aakash-gupta-scripted-demo",
   "private": true,
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "scripts": {
+    "validate": "node scripts/validate-demo.mjs",
+    "deploy": "node scripts/deploy-demo.mjs"
+  }
 }

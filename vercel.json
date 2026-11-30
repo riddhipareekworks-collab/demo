@@ -10,5 +10,33 @@
       "source": "/privacy",
       "destination": "/privacy.html"
     }
+  ],
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        },
+        {
+          "key": "X-Aakash-Experience",
+          "value": "scripted-demo"
+        }
+      ]
+    },
+    {
+      "source": "/script-demo",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        },
+        {
+          "key": "X-Aakash-Experience",
+          "value": "scripted-demo"
+        }
+      ]
+    }
   ]
 }
